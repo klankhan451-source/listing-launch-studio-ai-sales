@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Listing Launch Studio AI — AI Listing & Marketing Workspace for Etsy, TPT & KDP Sellers</title>
+<meta name="description" content="Listing Launch Studio AI turns one product idea into a complete, ready-to-publish listing pack — SEO titles, descriptions, tags, social posts and a launch plan. One-time $27, no subscription.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://klankhan451-source.github.io/listing-launch-studio-ai-sales/">
+<meta property="og:title" content="Listing Launch Studio AI — Complete Listing Packs in Minutes">
+<meta property="og:description" content="Titles, descriptions, tags, social posts and a launch plan for Etsy, TPT & KDP sellers. One-time $27 — no subscription. 14-day money-back guarantee.">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   body { font-family: Georgia, 'Times New Roman', serif; color:#1e293b; background:#FAF9F6; line-height:1.6; }
@@ -18,11 +23,13 @@
   .cta { display:inline-block; background:#f59e0b; color:#1e293b; font-family:Arial,sans-serif; font-weight:800; font-size:19px; padding:16px 42px; border-radius:10px; text-decoration:none; margin-top:18px; box-shadow:0 6px 20px rgba(0,0,0,.25); }
   .cta:hover { background:#fbbf24; }
   .secure { font-family:Arial,sans-serif; font-size:13px; color:#bfdbfe; margin-top:12px; }
+  .tryfree { font-family:Arial,sans-serif; font-size:14px; margin-top:14px; }
+  .tryfree a { color:#fde68a; font-weight:700; }
   section { padding:48px 0 8px; }
   h2 { font-size:28px; margin-bottom:16px; color:#1e3a8a; }
   p.lead { font-size:17px; margin-bottom:14px; }
   .grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:20px 0; }
-  @media (max-width:640px){ .grid{grid-template-columns:1fr;} header h1{font-size:31px;} }
+  @media (max-width:640px){ .grid{grid-template-columns:1fr;} header h1{font-size:31px;} body{padding-bottom:74px;} }
   .card { background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:20px; }
   .card h3 { font-size:17px; margin-bottom:6px; color:#1e293b; }
   .card p { font-size:15px; color:#475569; }
@@ -32,6 +39,14 @@
   .how { background:#eff6ff; border:1px solid #bfdbfe; border-radius:12px; padding:24px; margin:20px 0; }
   .how ol { margin-left:20px; }
   .how li { margin:8px 0; font-size:16px; }
+  .sample { background:#fff; border:1px solid #e2e8f0; border-left:5px solid #f59e0b; border-radius:12px; padding:24px; margin:20px 0; }
+  .sample .tag { display:inline-block; background:#fef3c7; color:#92400e; font-family:Arial,sans-serif; font-size:12px; font-weight:700; letter-spacing:.5px; padding:4px 12px; border-radius:999px; text-transform:uppercase; margin-bottom:12px; }
+  .sample h3 { font-size:17px; margin:14px 0 4px; color:#1e3a8a; }
+  .sample p { font-size:15px; color:#334155; }
+  .sample .mono { font-family:Arial,sans-serif; font-size:14px; color:#475569; }
+  .midcta { text-align:center; margin:26px 0 6px; }
+  .getbox { background:#fff; border:2px solid #1e3a8a; border-radius:12px; padding:24px; margin:28px 0; }
+  .getbox h3 { color:#1e3a8a; font-size:20px; margin-bottom:8px; text-align:center; }
   .guarantee { background:#ecfdf5; border:1px solid #a7f3d0; border-radius:12px; padding:24px; text-align:center; margin:28px 0; }
   .guarantee h3 { color:#065f46; font-size:20px; margin-bottom:6px; }
   .faq { margin:10px 0 30px; }
@@ -41,6 +56,13 @@
   .video-sec { padding:40px 0 4px; text-align:center; }
   .video-box { position:relative; max-width:760px; margin:14px auto 0; aspect-ratio:16/9; border-radius:14px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,.18); }
   .video-box iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .stickybar { display:none; }
+  @media (max-width:640px){
+    .stickybar { display:flex; position:fixed; left:0; right:0; bottom:0; background:#1e3a8a; color:#fff; padding:10px 16px; align-items:center; justify-content:space-between; z-index:50; box-shadow:0 -4px 16px rgba(0,0,0,.25); font-family:Arial,sans-serif; }
+    .stickybar .p { font-size:18px; font-weight:800; }
+    .stickybar .p s { font-weight:400; font-size:14px; color:#93c5fd; }
+    .stickybar a { background:#f59e0b; color:#1e293b; font-weight:800; font-size:15px; padding:10px 20px; border-radius:8px; text-decoration:none; }
+  }
   footer { background:#1e293b; color:#94a3b8; text-align:center; padding:26px 0; font-family:Arial,sans-serif; font-size:13px; }
   footer a { color:#cbd5e1; }
 </style>
@@ -54,6 +76,7 @@
     <div class="price-hero"><span class="was">$47</span> <span class="now">$27</span></div>
     <a class="cta" href="https://warriorplus.com/o2/buy/pgx8vh/gr2yf3/qfpr7r">Get Instant Access — $27</a>
     <div class="secure">One-time payment · Secure checkout via WarriorPlus · 14-day money-back guarantee</div>
+    <div class="tryfree">Not ready yet? <a href="https://listing-launch-studio-ai-production.up.railway.app/">Try the free plan first — 5 free generations, no card needed →</a></div>
   </div>
 </header>
 
@@ -61,6 +84,22 @@
   <div class="wrap">
     <h2>Watch it work — the 3-minute demo</h2>
     <div class="video-box"><iframe src="https://www.youtube-nocookie.com/embed/D77U7lZzPtA" title="Listing Launch Studio AI Demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Real output — an actual pack the app generated</h2>
+    <p class="lead">No mockups. This is a real listing pack Listing Launch Studio AI produced for a printable phonics workbook sold on Etsy:</p>
+    <div class="sample">
+      <span class="tag">Real generated pack · Etsy</span>
+      <h3>SEO title it wrote</h3>
+      <p>“Printable Phonics Workbook Kids Ages 4-7 Kindergarten Reading Worksheets CVC Words Letter Tracing Practice Preschool Learning Activity PDF”</p>
+      <h3>Tags it produced (13 included)</h3>
+      <p class="mono">phonics workbook · kindergarten pdf · cvc word worksheets · letter tracing print · preschool reading · homeschool phonics · learn to read pdf · kids activity pages · reading practice · teacher resources · printable workbook · early literacy · phonics worksheets</p>
+      <h3>Also in the same pack</h3>
+      <p>A full benefit-led product description, 5 listing highlights, SEO notes, ready-to-post social content and a step-by-step launch plan — all from one short product description.</p>
+    </div>
   </div>
 </section>
 
@@ -89,7 +128,24 @@
         <li>Copy, paste, publish. Done.</li>
       </ol>
     </div>
+    <div class="midcta">
+      <a class="cta" href="https://warriorplus.com/o2/buy/pgx8vh/gr2yf3/qfpr7r">Get Listing Launch Studio AI — $27</a>
+      <div class="secure" style="color:#64748b;">One-time payment · Instant delivery · 14-day guarantee</div>
+    </div>
     <p class="lead"><strong>Free vs Pro:</strong> the free plan includes 5 AI generations so you can try everything. This one-time purchase gives you a personal license code that unlocks <strong>unlimited Pro generations</strong> — no subscription, no monthly fee.</p>
+    <div class="getbox">
+      <h3>Everything you get today</h3>
+      <ul class="checks">
+        <li><strong>Pro license code</strong> — unlocks unlimited generations on your account</li>
+        <li>SEO titles, full descriptions, tags & KDP backend keywords in every pack</li>
+        <li>Social media posts and a launch plan generated with each listing</li>
+        <li>Marketplace-aware output for Etsy, TPT and Amazon KDP</li>
+        <li>Free starter account with 5 generations included</li>
+        <li>Email support from a human</li>
+        <li>14-day money-back guarantee</li>
+      </ul>
+      <p style="text-align:center; font-family:Arial,sans-serif;"><s style="color:#94a3b8;">$47</s> <strong style="font-size:22px;">$27 one-time</strong> — no subscription, ever.</p>
+    </div>
     <div class="guarantee">
       <h3>14-Day Money-Back Guarantee</h3>
       <p>Try Listing Launch Studio AI Pro for 14 days. If it doesn't save you real time on your next launch, email us and we'll refund you — no questions, no hard feelings.</p>
@@ -98,8 +154,12 @@
       <h2>Questions</h2>
       <h3>How do I receive my license?</h3>
       <p>Right after checkout, WarriorPlus shows you an Access link for this product. Open it — our claim page loads with your purchase details already filled in, and one click gives you your personal license code. Then paste it in the app under Account Settings → Pro License.</p>
+      <h3>Can I try it before I buy?</h3>
+      <p>Yes — <a href="https://listing-launch-studio-ai-production.up.railway.app/">create a free account</a> and use your 5 free generations first. If you like the output, the $27 license unlocks unlimited Pro generations on that same account.</p>
       <h3>Is this a subscription?</h3>
       <p>No. One payment of $27 unlocks Pro on your account. There are no monthly fees.</p>
+      <h3>Do I need to install anything?</h3>
+      <p>No. Listing Launch Studio AI runs in your browser on any device — phone, tablet or computer.</p>
       <h3>Which marketplaces are supported?</h3>
       <p>Etsy, Teachers Pay Teachers (TPT) and Amazon KDP.</p>
       <h3>Who do I contact for help?</h3>
@@ -114,5 +174,6 @@
 <footer>
   <div class="wrap">Listing Launch Studio AI · Support: <a href="mailto:klankhan451@gmail.com">klankhan451@gmail.com</a><br>This product is sold and delivered via WarriorPlus. Results vary by product and niche; no earnings are promised or implied.</div>
 </footer>
+<div class="stickybar"><span class="p"><s>$47</s> $27</span><a href="https://warriorplus.com/o2/buy/pgx8vh/gr2yf3/qfpr7r">Get Instant Access</a></div>
 </body>
 </html>
